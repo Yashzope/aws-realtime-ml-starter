@@ -1,0 +1,4 @@
+confluent-kafka==2.16.2
+boto3==1.45.8
+scikit-learn==1.10.0
+joblib
