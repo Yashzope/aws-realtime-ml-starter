@@ -5,3 +5,9 @@
 .env
 *.pem
 __pycache__/
+
+# Python / ML artifacts
+.venv/
+__pycache__/
+*.pyc
+artifacts/
